@@ -1,0 +1,72 @@
+<ion-header translucent="true">
+  <ion-toolbar class="toolbar">
+    <ion-buttons slot="start">
+      <ion-button routerLink="/inicio">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Productos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content fullscreen class="productos-content">
+
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Productos</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- TÍTULO -->
+  <section class="titulo">
+    <h2>Nuestros Productos</h2>
+    <p>Tecnología de alta calidad para ti</p>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <ion-grid class="productos-grid">
+    <ion-row class="ion-justify-content-center">
+
+      <!-- PRODUCTO 1 -->
+      <ion-col size="12" size-md="4" size-lg="3">
+        <ion-card class="producto-card">
+          <ion-icon name="laptop-outline"></ion-icon>
+          <h3>Laptop Gaming</h3>
+          <p class="descripcion">Alto rendimiento para gaming y trabajo.</p>
+          <p class="precio">$1.200</p>
+          <ion-button expand="block" shape="round" (click)="comprarProducto('Laptop Gaming')">
+            Comprar
+          </ion-button>
+        </ion-card>
+      </ion-col>
+
+      <!-- PRODUCTO 2 -->
+      <ion-col size="12" size-md="4" size-lg="3">
+        <ion-card class="producto-card">
+          <ion-icon name="phone-portrait-outline"></ion-icon>
+          <h3>Smartphone</h3>
+          <p class="descripcion">Potencia, diseño y tecnología.</p>
+          <p class="precio">$650</p>
+          <ion-button expand="block" shape="round" (click)="comprarProducto('Smartphone')">
+            Comprar
+          </ion-button>
+        </ion-card>
+      </ion-col>
+
+      <!-- PRODUCTO 3 -->
+      <ion-col size="12" size-md="4" size-lg="3">
+        <ion-card class="producto-card">
+          <ion-icon name="headset-outline"></ion-icon>
+          <h3>Auriculares</h3>
+          <p class="descripcion">Sonido envolvente premium.</p>
+          <p class="precio">$120</p>
+          <ion-button expand="block" shape="round" (click)="comprarProducto('Auriculares')">
+            Comprar
+          </ion-button>
+        </ion-card>
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+
+</ion-content>
